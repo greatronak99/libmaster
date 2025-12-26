@@ -1,0 +1,5 @@
+{
+  "name": "LibMaster Pro - Library Management System",
+  "description": "A professional-grade library management interface designed to sync with Google Sheets, featuring book tracking, analytics, and automated spreadsheet formatting.",
+  "requestFramePermissions": []
+}
